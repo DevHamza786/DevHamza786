@@ -1,75 +1,90 @@
-# 👋 Hi there! I'm **Muhammad Hamza**
+# Muhammad Hamza Mehmood
 
-### 🚀 Full‑Stack Developer | Laravel | API Systems | Backend Architect
+## AI Automation & Backend Systems Engineer
 
-I build scalable, production‑ready backend systems and web applications using Laravel, PHP, and modern best practices. I enjoy turning ideas into real‑world solutions that are clean, maintainable, and client‑ready.
+I build production-ready backend systems, AI-powered workflows, voice automation tools, and scalable web platforms.
 
----
-
-## 💼 About Me
-
-✔️ 3+ years experience building business solutions  
-✔️ Expert in backend development with Laravel  
-✔️ Strong understanding of API design & database management  
-✔️ Passionate about clean code and real‑world problem solving  
-
----
-
-## 🧠 Skills & Expertise
-
-### 🧩 Backend
-- **Laravel**, PHP  
-- MVC Architecture & REST APIs  
-- Database Migration & Eloquent ORM  
-- Authentication & Authorization
-
-### 💾 Databases
-- **MySQL**, PostgreSQL  
-- Query Optimization & Schema Design
-
-### 🛠 Tools
-- Git & GitHub  
-- Composer  
-- VSCode / IDEs  
-- Testing (PHPUnit)
+My work focuses on:
+- AI workflow orchestration
+- Voice & calling agents
+- Laravel backend systems
+- Automation pipelines
+- API architecture
+- Full-stack SaaS applications
+- Business process automation
 
 ---
 
-## 🚀 Featured Projects
+## Tech Stack
 
-Here are some of my best, client‑ready projects:
+### Backend & APIs
+- Laravel
+- PHP
+- Python
+- REST APIs
+- MVC Architecture
+- Queue Systems
+- Webhooks
 
-### 🔗 Workflow System
-**Workflow automation & module‑based backend**  
-📌 https://github.com/DevHamza786/workflow
+### AI & Automation
+- LLM Integrations
+- AI Workflow Automation
+- Prompt Pipelines
+- Voice Agent Systems
+- Playwright Automation
+- Streamlit
 
-### 🧩 MBEST Backend
-**Enterprise‑ready API backend built with Laravel**  
-📌 https://github.com/DevHamza786/mbest-backend
-
-### 📄 Invoice System
-**Invoice & billing management system**  
-📌 https://github.com/DevHamza786/invoice
-
-### 🔌 Wireonn
-**Workflow & integration backend solution**  
-📌 https://github.com/DevHamza786/wireonn
-
-### 📊 Accounting System
-**Core accounting & billing backend (Laravel)**  
-📌 https://github.com/DevHamza786/accounting
-
----
-
-## 📫 Contact Me
-
-📧 Email: **muhammadhamzamehmood@gmail.com**  
-💼 LinkedIn: **https://www.linkedin.com/in/hamza-mehmood-1225b7208/**  
+### Databases & Infrastructure
+- MySQL
+- PostgreSQL
+- Redis
+- Docker
+- Git & GitHub
 
 ---
 
-## 🎯 Let's Build Something Great
+## Featured Projects
 
-I'm always open to new opportunities, freelance projects, and collaborations.  
-Feel free to reach out!
+### CanvasAI Design Studio
+AI-powered creative workflow platform focused on automation, generation pipelines, and scalable backend architecture.
 
+### Calling Agent Systems
+Voice automation and conversational workflow systems with AI integrations and orchestration logic.
+
+### Enterprise Workflow Platforms
+Built modular Laravel-based workflow, CRM, accounting, and operational management systems.
+
+### Backend & API Systems
+Production-ready backend platforms with scalable architecture, authentication systems, integrations, and optimized database design.
+
+---
+
+## Engineering Focus
+
+I enjoy building systems that combine:
+- automation
+- backend scalability
+- AI-assisted workflows
+- operational efficiency
+- real-world business logic
+
+Most of my experience comes from shipping production-oriented systems rather than building tutorial/demo projects.
+
+---
+
+## Current Focus
+
+Currently exploring:
+- AI orchestration systems
+- Voice AI workflows
+- Realtime automation pipelines
+- Agentic workflows
+- Scalable SaaS infrastructure
+
+---
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/hamza-mehmood-1225b7208/
+- GitHub: https://github.com/DevHamza786
+- Email: muhammadhamzamehmood@gmail.com
